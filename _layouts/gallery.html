@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="pl">
+    {% include head.html %}
+    <body>
+        {% include header.html %}
+        <main>
+            <div class="container">
+                {% assign image_files = site.static_files | where: "photo", true %}
+                {% for myimage in image_files %}
+                <img src="{{ '/assets/photos/' | append: myimage.name | relative_url }}" />
+                {{myimage.path}}
+                {% endfor %}
+            </div>
+        </main>
+        {% include footer.html %}
+    </body>
+</html>
