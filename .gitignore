@@ -4,3 +4,8 @@ _site
 .jekyll-metadata
 vendor
 .DS_Store
+
+# don't commit gallery images
+assets/photos
+assets/thumbnails
+_data/gallery.yml

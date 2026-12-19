@@ -51,6 +51,7 @@ h3 {
 
 p {
     margin-bottom: 2rem;
+    display: block;
 }
 
 a {
@@ -91,8 +92,8 @@ footer {
     display: block;
     max-width: 1200px;
     margin: 0 auto;
-    padding-left: 2rem;
-    padding-right: 2rem;
+    // padding-left: 2rem;
+    // padding-right: 2rem;
     width: 100%;
 }
 
@@ -117,4 +118,13 @@ ul.post-list {
 
 img {
     width: 100%;
+}
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    img {
+    display: inline;
+    width: auto;
+    float: left;
+}
 }
